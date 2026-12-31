@@ -38,20 +38,16 @@ Please also check the SHA256 sum of the files to ensure the data intergrity:
 
 ## Evaluation
 
-***[🔥02.16.2023: Our [CodaLab competition](https://codalab.lisn.upsaclay.fr/competitions/10703) is on live now!]***
-
-Please submit your results on 
- - 💯 [**CodaLab**](https://codalab.lisn.upsaclay.fr/competitions/10703).
-
+Submit MOSEv1 validation results to [Codabench (MOSEv1)](https://www.codabench.org/competitions/12220/).
 
 ## File Structure
 
-The dataset follows a similar structure as [DAVIS](https://davischallenge.org/) and [Youtube-VOS](https://youtube-vos.org/). The dataset consists of two parts: `JPEGImages` which holds the frame images, and `Annotations` which contains the corresponding segmentation masks. The frame images are numbered using five-digit numbers. Annotations are saved in color-pattlate mode PNGs like DAVIS.
+The directory layout follows [DAVIS](https://davischallenge.org/) and [YouTube-VOS](https://youtube-vos.org/). `JPEGImages` contains video frames with five-digit filenames. `Annotations` contains the corresponding indexed PNG masks.
 
-Please note that while annotations for all frames in the training set are provided, annotations for the validation set will only include the first frame.
+The example below shows the training split, which includes masks for every frame. The public validation split provides only the first-frame mask for each video.
 
 ```
-<train/valid.tar>
+<train>
 │
 ├── Annotations
 │ │ 
